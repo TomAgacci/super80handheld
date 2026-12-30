@@ -6,7 +6,7 @@ GES80 SYSTEM-ON-CHIP ARCHITECTURE
 
 COPYRIGHT AND LICENSING DECLARATION
 
-Copyright © 2026 [Copyright Holder]
+Copyright © 2026 Maximillian C Smith
 Super80™ and GES80 Project.
 
 CREATIVE COMMONS LICENSE
