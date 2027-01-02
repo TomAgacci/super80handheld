@@ -6,6 +6,8 @@ chip to be tested with the firmware before manufacturing an entire GES80 chip. T
 the unfinished emulators serve as a building block to enter the rest of the matrix and alter the bisrv.asd file. It shouldn't be too hard
 and the GES80 chip is theoretically the same capability.
 
+Super80 bisrv.asd bios.
+
 SUPER80™
 GES80 SYSTEM-ON-CHIP ARCHITECTURE
 
