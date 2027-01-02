@@ -8,14 +8,14 @@ and the GES80 chip is theoretically the same capability.
 
 No git h1512 source or data files from any game consoles were used.
 
-# SUPER80 SF2000 V13
+# SUPER80 sf V13
 ## BISRV BIOS & FIRMWARE README
 
 ---
-- **Project:** Super80 SF2000
+- **Project:** Super80 sf
 - **Firmware Version:** 13
 - **BIOS Filename:** BISRV.ASD
-- **Target Hardware:** SF2000
+- **Target Hardware:** sf
 - **Target Architecture:** MIPS32
 - **Release Type:** Integration Candidate
 - **Documentation Date:** January 1, 2027
@@ -26,7 +26,7 @@ No git h1512 source or data files from any game consoles were used.
 ## 1. Project Description
 
 Super80 is an experimental consolidated firmware
-project targeting the SF2000 handheld platform.
+project targeting the sf handheld platform.
 
 The project combines the GES80 engine architecture,
 Reduction ROM, SPMS firmware, graphics engines,
@@ -117,7 +117,7 @@ The following represents the intended integrated
 architecture, not a verified execution sequence.
 
 ```text
-SUPER80 SF2000 V13
+SUPER80 sf V13
 |
 +-- BISRV BIOS
 |   +-- Hardware initialization
@@ -148,7 +148,7 @@ SUPER80 SF2000 V13
 |   +-- MR138
 |   +-- ECTO
 |
-+-- Physical SF2000 Hardware
++-- Physical sf Hardware
 ```
 
 ## 5. Firmware Development History
@@ -195,7 +195,7 @@ native executable build.
 | New native ELF | UNVERIFIED |
 | Native BISRV regeneration | OUTSTANDING |
 | Physical G64/GATC framebuffer | UNVERIFIED |
-| Physical SF2000 startup | UNVERIFIED |
+| Physical sf startup | UNVERIFIED |
 
 ### Verification Legend
 
@@ -232,7 +232,7 @@ Previously reported source archive containing
 `GES80_SPMS_Master_Integration_Matrix_v13.csv`
 
 Consolidated hardware and software integration
-matrix for Super80 SF2000 v13.
+matrix for Super80 sf v13.
 
 ### Build Report
 
@@ -268,7 +268,7 @@ and native probe ELF files.
 - [ ] Verify physical hardware addresses.
 - [ ] Verify G64/GATC physical framebuffer.
 - [ ] Execute consolidated verification suite.
-- [ ] Verify physical SF2000 startup.
+- [ ] Verify physical sf startup.
 - [ ] Update consolidated integration matrix.
 - [ ] Package final firmware and original sources.
 
@@ -332,7 +332,7 @@ reconstructed, or successfully compiled.
 
 ## 13. Current Firmware Limitations
 
-Super80 SF2000 v13 is not currently established
+Super80 sf v13 is not currently established
 as a fully compiled or physically verified
 replacement firmware.
 
@@ -342,13 +342,13 @@ Outstanding limitations include:
 - Incomplete REDUCT_LD linking.
 - Outstanding native BISRV regeneration.
 - Unverified physical framebuffer integration.
-- Unverified physical SF2000 startup.
+- Unverified physical sf startup.
 - Incomplete source provenance.
 
 ## 14. Hardware Safety Warning
 
 **DO NOT FLASH THE EXPERIMENTAL BISRV.ASD
-ONTO PHYSICAL SF2000 HARDWARE YET.**
+ONTO PHYSICAL sf HARDWARE YET.**
 
 The experimental BISRV must not be flashed
 until binary, startup, memory, and hardware
@@ -362,6 +362,84 @@ binary integrity against its reference hash,
 not hardware compatibility or correct execution.
 
 ## 15. Latest Firmware Version
+
+```text
+==================================================
+              SUPER80 sf
+==================================================
+
+FIRMWARE VERSION:          V13
+BIOS IMAGE:                BISRV.ASD
+TARGET PLATFORM:           sf
+TARGET ARCHITECTURE:       MIPS32
+SOURCE BASE:               GES80 V0.81
+PREVIOUS FIRMWARE:         SUPER80 V12 SPMS
+
+RESTORED SOURCE PATHS:     1534
+INTEGRATION ZIP ENTRIES:   1540
+SOURCE ZIP ENTRIES:        1507
+PROVENANCE OUTSTANDING:    278
+
+COROM BISRV RECOVERY:      PASS
+COROM SHA-256:             PASS
+HISTORICAL ELF RECOVERY:   PASS
+ARCHIVE INTEGRITY:         PASS
+
+GPU09 COMPILATION:         UNRESOLVED
+REDUCT_LD LINKING:         OUTSTANDING
+NATIVE BISRV GENERATION:   OUTSTANDING
+PHYSICAL FRAMEBUFFER:      UNVERIFIED
+PHYSICAL sf BOOT:      UNVERIFIED
+
+RELEASE CLASSIFICATION:
+
+          SOURCE INTEGRATION CANDIDATE
+
+       NOT A VERIFIED FLASHABLE RELEASE
+
+==================================================
+```
+
+## 16. Next Development Milestone
+
+Complete Super80 sf v13 by resolving
+existing dependencies without replacing
+the original engine implementations.
+
+The next development milestone requires:
+
+- GPU09 native compilation.
+- REDUCT_LD executable linking.
+- Native ELF generation.
+- Native BISRV.ASD generation.
+- Consolidated verification.
+- Physical sf hardware verification.
+- Final firmware and source distribution.
+
+## 17. Documentation Sources
+
+- Super200 project development records.
+- Combine Reduction ROM Chats.
+- Super80 sf v13 integration report.
+- Historical GES80 source recovery records.
+
+## 18. Final Release Statement
+
+Super80 sf v13 is the latest documented
+firmware version as of January 1, 2027.
+
+The accessible source consolidation has been
+completed, but the full native executable
+build and physical hardware verification
+remain outstanding.
+
+---
+
+**SUPER80 sf V13**
+
+**BISRV BIOS / REDUCTION ROM / GES80 / SPMS**
+
+**END OF README.md**
 
 ```text
 ==================================================
