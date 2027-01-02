@@ -1,6 +1,11 @@
 # super80handheld
 Super80(tm) an authorized gameplayer handheld for manufacturing.
 
+I've included the firmware candidate for the former board for the H1512 chip with Mali 400/900mhz. It is a really fast, unlocked
+chip to be tested with the firmware before manufacturing an entire GES80 chip. The firmware includes GES80 architecture and
+the unfinished emulators serve as a building block to enter the rest of the matrix and alter the bisrv.asd file. It should be too hard
+and the GES80 chip is theoretically the same capability.
+
 SUPER80™
 GES80 SYSTEM-ON-CHIP ARCHITECTURE
 
